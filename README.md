@@ -1,5 +1,5 @@
 
-# PHP Built-in Functions Demo 🍬
+# PHP Built-in Functions Demo 
 
 ## Overview
 
